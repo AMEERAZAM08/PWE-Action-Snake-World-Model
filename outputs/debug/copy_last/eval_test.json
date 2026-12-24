@@ -1,0 +1,70 @@
+{
+  "model": "copy_last",
+  "split": "test",
+  "horizons": {
+    "1": {
+      "board": {
+        "exact": 0.00625,
+        "cell_acc": 0.9703125,
+        "head_err": 0.99375,
+        "body_iou": 0.6031277923465423,
+        "illegal": 0.0
+      },
+      "food": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.054550055120335214,
+        "pr_auc": 0.047628897829229515,
+        "tp": 0,
+        "fp": 0,
+        "fn": 9,
+        "tn": 151,
+        "support": 9
+      },
+      "collision": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.006348676126645206,
+        "pr_auc": 0.25,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 159,
+        "support": 1
+      },
+      "n": 160
+    },
+    "4": {
+      "board": {
+        "exact": 0.0,
+        "cell_acc": 0.9225503355704696,
+        "head_err": 3.087248322147651,
+        "body_iou": 0.19506774589186746,
+        "illegal": 0.0
+      },
+      "food": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.09090327635802595,
+        "pr_auc": 0.08229918653180787,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "tn": 135,
+        "support": 14
+      },
+      "collision": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.0003235037524339547,
+        "pr_auc": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 149,
+        "support": 0
+      },
+      "n": 149
+    }
+  }
+}

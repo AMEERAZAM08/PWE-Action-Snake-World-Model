@@ -1,0 +1,11 @@
+{
+  "policy": "mpc",
+  "model": "pwe",
+  "episodes": 4,
+  "avg_food": 0.5,
+  "median_score": 0.0,
+  "avg_survival": 63.0,
+  "collision_rate": 0.25,
+  "seconds": 3.2187746670097113,
+  "latency_per_episode": 0.8046936667524278
+}

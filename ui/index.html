@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snake World Model Inference</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">PWE-Action</p>
+      <h1>Inference viewer</h1>
+    </div>
+    <div class="status" id="status">Loading model…</div>
+  </header>
+
+  <section class="controls">
+    <label>Model
+      <select id="model">
+        <option value="pwe">PWE-Action</option>
+        <option value="cnn_gru">CNN + GRU</option>
+        <option value="copy_last">Copy last</option>
+      </select>
+    </label>
+    <label>Seed
+      <input id="seed" type="number" value="20000" />
+    </label>
+    <label>Policy
+      <select id="policy">
+        <option value="manual">Manual</option>
+        <option value="mpc" selected>MPC</option>
+        <option value="exact">Exact planner</option>
+        <option value="random">Random</option>
+      </select>
+    </label>
+    <button id="reset">Reset</button>
+    <button id="imagine">Imagine 8 steps</button>
+    <button id="autoplay">Autoplay</button>
+  </section>
+
+  <section class="boards">
+    <article>
+      <h2>Real simulator</h2>
+      <img id="real" alt="Real Snake frame" />
+      <p class="caption">True score <strong id="realScore">0</strong></p>
+    </article>
+    <article>
+      <h2>Model imagination</h2>
+      <img id="imagined" alt="Imagined Snake frame" />
+      <p class="caption">Predicted score <strong id="predScore">0.00</strong></p>
+    </article>
+    <article class="metrics">
+      <h2>This step</h2>
+      <dl>
+        <div><dt>Action</dt><dd id="action">—</dd></div>
+        <div><dt>P(food)</dt><dd id="pFood">—</dd></div>
+        <div><dt>P(collision)</dt><dd id="pCol">—</dd></div>
+        <div><dt>Head error</dt><dd id="headErr">—</dd></div>
+        <div><dt>Cell accuracy</dt><dd id="cellAcc">—</dd></div>
+      </dl>
+      <div class="pad">
+        <button data-action="0">Turn left</button>
+        <button data-action="1">Straight</button>
+        <button data-action="2">Turn right</button>
+      </div>
+    </article>
+  </section>
+
+  <section class="openloop" id="openloop" hidden>
+    <h2>Open-loop imagination</h2>
+    <p>Top row is the model. Bottom row is the real game. The model sees only the start history.</p>
+    <div class="strip" id="imaginedStrip"></div>
+    <div class="strip" id="realStrip"></div>
+  </section>
+
+  <section class="history">
+    <h2>Step log</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>t</th><th>action</th><th>P(food)</th><th>food</th><th>P(col)</th><th>col</th><th>S</th><th>Ŝ</th><th>head err</th>
+        </tr>
+      </thead>
+      <tbody id="history"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js?v=autoplay2"></script>
+</body>
+</html>

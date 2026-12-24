@@ -1,0 +1,47 @@
+{
+  "copy_last_h1_cell_acc": 0.9704374999999998,
+  "copy_last_h1_head_err": 0.99375,
+  "cnn_gru_h1_cell_acc": 0.993375,
+  "cnn_gru_h1_head_err": 0.0,
+  "pwe_h1_cell_acc": 0.991875,
+  "pwe_h1_head_err": 0.0,
+  "pwe_h1_food_recall": 1.0,
+  "pwe_h1_collision_recall": 1.0,
+  "random_avg_food": 0.3333333333333333,
+  "random_avg_survival": 19.333333333333332,
+  "exact_avg_food": 11.083333333333334,
+  "mpc_avg_food": 0.9166666666666666,
+  "mpc_avg_survival": 63.0,
+  "mpc_collision_rate": 0.25,
+  "preview": "/Users/ameerazam/Documents/exp-things/snake_worlds_models/outputs/mac/pwe/open_loop.png",
+  "routing": {
+    "random": {
+      "exact": 0.1375,
+      "cell_acc": 0.991125,
+      "head_err": 0.0,
+      "body_iou": 0.8708539724164723,
+      "illegal": 0.0375
+    },
+    "motion": {
+      "exact": 0.1875,
+      "cell_acc": 0.9914999999999999,
+      "head_err": 0.0,
+      "body_iou": 0.8460250686813188,
+      "illegal": 0.05
+    },
+    "similarity": {
+      "exact": 0.25,
+      "cell_acc": 0.992125,
+      "head_err": 0.025,
+      "body_iou": 0.8703506909756908,
+      "illegal": 0.0375
+    },
+    "future": {
+      "exact": 0.2,
+      "cell_acc": 0.991125,
+      "head_err": 0.05,
+      "body_iou": 0.8474644973082472,
+      "illegal": 0.05
+    }
+  }
+}

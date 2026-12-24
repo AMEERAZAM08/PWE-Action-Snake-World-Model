@@ -1,0 +1,11 @@
+{
+  "policy": "random",
+  "model": null,
+  "episodes": 12,
+  "avg_food": 0.3333333333333333,
+  "median_score": 0.0,
+  "avg_survival": 19.333333333333332,
+  "collision_rate": 1.0,
+  "seconds": 0.01599233318120241,
+  "latency_per_episode": 0.0013326944317668676
+}

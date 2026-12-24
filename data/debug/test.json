@@ -1,0 +1,194 @@
+[
+  {
+    "episode_id": 20000,
+    "seed": 20000,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20001,
+    "seed": 20001,
+    "policy": "random",
+    "length": 10
+  },
+  {
+    "episode_id": 20002,
+    "seed": 20002,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20003,
+    "seed": 20003,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20004,
+    "seed": 20004,
+    "policy": "random",
+    "length": 10
+  },
+  {
+    "episode_id": 20005,
+    "seed": 20005,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20006,
+    "seed": 20006,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20007,
+    "seed": 20007,
+    "policy": "random",
+    "length": 11
+  },
+  {
+    "episode_id": 20008,
+    "seed": 20008,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20009,
+    "seed": 20009,
+    "policy": "food",
+    "length": 79
+  },
+  {
+    "episode_id": 20010,
+    "seed": 20010,
+    "policy": "random",
+    "length": 20
+  },
+  {
+    "episode_id": 20011,
+    "seed": 20011,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20012,
+    "seed": 20012,
+    "policy": "random",
+    "length": 17
+  },
+  {
+    "episode_id": 20013,
+    "seed": 20013,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20014,
+    "seed": 20014,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20015,
+    "seed": 20015,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20016,
+    "seed": 20016,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20017,
+    "seed": 20017,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20018,
+    "seed": 20018,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20019,
+    "seed": 20019,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20020,
+    "seed": 20020,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20021,
+    "seed": 20021,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20022,
+    "seed": 20022,
+    "policy": "random",
+    "length": 8
+  },
+  {
+    "episode_id": 20023,
+    "seed": 20023,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20024,
+    "seed": 20024,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20025,
+    "seed": 20025,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20026,
+    "seed": 20026,
+    "policy": "random",
+    "length": 62
+  },
+  {
+    "episode_id": 20027,
+    "seed": 20027,
+    "policy": "random",
+    "length": 12
+  },
+  {
+    "episode_id": 20028,
+    "seed": 20028,
+    "policy": "food",
+    "length": 80
+  },
+  {
+    "episode_id": 20029,
+    "seed": 20029,
+    "policy": "survival",
+    "length": 80
+  },
+  {
+    "episode_id": 20030,
+    "seed": 20030,
+    "policy": "random",
+    "length": 19
+  },
+  {
+    "episode_id": 20031,
+    "seed": 20031,
+    "policy": "random",
+    "length": 45
+  }
+]

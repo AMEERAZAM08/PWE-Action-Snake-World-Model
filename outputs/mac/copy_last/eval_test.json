@@ -1,0 +1,102 @@
+{
+  "model": "copy_last",
+  "split": "test",
+  "horizons": {
+    "1": {
+      "board": {
+        "exact": 0.00625,
+        "cell_acc": 0.9704374999999998,
+        "head_err": 0.99375,
+        "body_iou": 0.6207002719502719,
+        "illegal": 0.0
+      },
+      "food": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.08467591699139147,
+        "pr_auc": 0.07317340297658113,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "tn": 146,
+        "support": 14
+      },
+      "collision": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.006348676126645206,
+        "pr_auc": 0.005494505494505495,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 159,
+        "support": 1
+      },
+      "n": 160
+    },
+    "4": {
+      "board": {
+        "exact": 0.0,
+        "cell_acc": 0.9207284768211919,
+        "head_err": 3.357615894039735,
+        "body_iou": 0.20024117822618018,
+        "illegal": 0.0
+      },
+      "food": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.08970354427053466,
+        "pr_auc": 0.07769369075449584,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "tn": 137,
+        "support": 14
+      },
+      "collision": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.006707792360869718,
+        "pr_auc": 0.014285714285714285,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 150,
+        "support": 1
+      },
+      "n": 151
+    },
+    "8": {
+      "board": {
+        "exact": 0.0,
+        "cell_acc": 0.8872916666666666,
+        "head_err": 4.9375,
+        "body_iou": 0.0854364822639139,
+        "illegal": 0.0
+      },
+      "food": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.10743767929396733,
+        "pr_auc": 0.09782504363195296,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16,
+        "tn": 128,
+        "support": 16
+      },
+      "collision": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "brier": 0.007018139723779789,
+        "pr_auc": 0.00510204081632653,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 143,
+        "support": 1
+      },
+      "n": 144
+    }
+  }
+}

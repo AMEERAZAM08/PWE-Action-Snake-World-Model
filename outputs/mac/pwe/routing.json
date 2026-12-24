@@ -1,0 +1,34 @@
+{
+  "budget": 32,
+  "full_tokens": 100,
+  "methods": {
+    "random": {
+      "exact": 0.1375,
+      "cell_acc": 0.991125,
+      "head_err": 0.0,
+      "body_iou": 0.8708539724164723,
+      "illegal": 0.0375
+    },
+    "motion": {
+      "exact": 0.1875,
+      "cell_acc": 0.9914999999999999,
+      "head_err": 0.0,
+      "body_iou": 0.8460250686813188,
+      "illegal": 0.05
+    },
+    "similarity": {
+      "exact": 0.25,
+      "cell_acc": 0.992125,
+      "head_err": 0.025,
+      "body_iou": 0.8703506909756908,
+      "illegal": 0.0375
+    },
+    "future": {
+      "exact": 0.2,
+      "cell_acc": 0.991125,
+      "head_err": 0.05,
+      "body_iou": 0.8474644973082472,
+      "illegal": 0.05
+    }
+  }
+}

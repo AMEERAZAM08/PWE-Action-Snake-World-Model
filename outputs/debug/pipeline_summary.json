@@ -1,0 +1,40 @@
+{
+  "copy_last_h1_cell_acc": 0.9703125,
+  "cnn_gru_h1_cell_acc": 0.8399374999999999,
+  "pwe_h1_cell_acc": 0.8317499999999999,
+  "pwe_h1_food_recall": 0.5555555555555556,
+  "random_avg_food": 0.3333333333333333,
+  "exact_avg_food": 11.083333333333334,
+  "mpc_avg_food": 0.16666666666666666,
+  "preview": "/Users/ameerazam/Documents/exp-things/snake_worlds_models/outputs/debug/pwe/open_loop.png",
+  "routing": {
+    "random": {
+      "exact": 0.0,
+      "cell_acc": 0.8245000000000001,
+      "head_err": 4.65,
+      "body_iou": 0.05410948548601189,
+      "illegal": 1.0
+    },
+    "motion": {
+      "exact": 0.0,
+      "cell_acc": 0.8376249999999998,
+      "head_err": 4.625,
+      "body_iou": 0.06676419389595531,
+      "illegal": 1.0
+    },
+    "similarity": {
+      "exact": 0.0,
+      "cell_acc": 0.81375,
+      "head_err": 4.725,
+      "body_iou": 0.06972272159848059,
+      "illegal": 1.0
+    },
+    "future": {
+      "exact": 0.0,
+      "cell_acc": 0.829875,
+      "head_err": 4.7375,
+      "body_iou": 0.059837083758398,
+      "illegal": 1.0
+    }
+  }
+}

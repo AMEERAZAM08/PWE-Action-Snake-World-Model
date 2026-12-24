@@ -1,0 +1,11 @@
+{
+  "policy": "mpc",
+  "model": "cnn_gru",
+  "episodes": 4,
+  "avg_food": 4.0,
+  "median_score": 5.0,
+  "avg_survival": 80.0,
+  "collision_rate": 0.0,
+  "seconds": 4.151380124967545,
+  "latency_per_episode": 1.0378450312418863
+}
